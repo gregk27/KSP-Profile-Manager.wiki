@@ -1,0 +1,1 @@
+Kerbal Space Program Profile Manager is a software utility to allow users to have multiple KSP profiles, with separate mods and saves.
