@@ -4,7 +4,7 @@ Enter a name for the new profile and click continue
 
 Click `load` to load the new profile
 
-!(https://snag.gy/k1mvOu.jpg)
+![https://snag.gy/k1mvOu.jpg]
 
 ## Adding squad folder to new profile
 
