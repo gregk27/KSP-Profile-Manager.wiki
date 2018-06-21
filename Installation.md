@@ -2,13 +2,13 @@ Installation is easy!
 
 Step 1: Get the [newest release](https://github.com/Aree-Vanier/KSP-Profile-Manager/releases)
 
-Step 2: **BACK UP YOUR SAVES** (and possilby mods). While it shouldn't happen, saves may be damaged by the install process
+Step 2: **BACK UP YOUR SAVES** (and possibly mods). While it shouldn't happen, saves may be damaged by the install process
 
 Step 3: Run `KSP-Profile-Manager.exe`
 
 Step 4: Enter the required information on the installation page
 
-[IMAGE OF INSTALL PAGE]
+![Install page](https://steemitimages.com/0x0/https://cdn.steemitimages.com/DQmeTG5cqBdaDfaCnVYn2kUevefP8LyA46qdDpi4qZt3KHs/image.png "Install page")
 
 Step 5: Wait for the installation process. This may take some time as it has to copy all mods and saves.
 
