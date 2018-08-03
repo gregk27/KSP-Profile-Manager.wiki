@@ -1,6 +1,6 @@
 To create a profile, click the `New Profile` button in the top left.
 
-Enter a name for the new profile and click continue
+Enter a name for the new profile, select the game version and click continue
 
 ![](https://snag.gy/k1mvOu.jpg)
 
