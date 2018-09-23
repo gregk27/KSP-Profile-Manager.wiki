@@ -1,4 +1,4 @@
-Select the profile you wish to edit then:
+Load the profile you wish to edit then:
 
 ## Via CKAN
 Launch CKAN and install mods as normal.
