@@ -1,5 +1,10 @@
-To create a profile, click the `New Profile` button in the top left.
+To create a profile, click the `New Profile` button next to the search bar.
 
-Enter a name for the new profile, select the game version and click continue
+![New profile](https://i.imgur.com/bUOhRII.png "New Profile")
 
-Click `load` to load the new profile
+Enter a name for the new profile, select the game version and click "create"
+
+![New Profile](https://i.imgur.com/wL4ciVE.png "New Profile")
+
+You may have to restart the profile manager for your profile to be detected
+
