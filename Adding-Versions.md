@@ -20,21 +20,12 @@ This is somewhat more complicated, as you have to manually create a profile, how
 
 ```Javascript
 {
-  "mode":"manual",
-  "version":"64",
   "path":"C:\\Steam\\steamapps\\common\\Kerbal Space Program\\KSP_x64.exe",
-  "profile":{
   "selected":0,
   "profiles":[
-    "Profile 1",
-    "Profile 2",
-    "[NEW PROFILE NAME]"       `<--- First new line`
-  ],
-  "versions":[
-    "1_4_1",
-    "1_4_1",
-    "[NEW PROFILE VERSION]"    `<--- Second new line`
-   ]
-  }
+    {"name":"Profile 1","version":"1_4_1"},
+    {"name":"Profile 2","version":"1_4_1"},
+    {"name":[PROFILE NAME],"version":[PROFILE VERSION]}
+  ]
 }
 ```
